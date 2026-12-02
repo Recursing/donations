@@ -1,6 +1,6 @@
 # Donations
 
-Every donation in my [Giving What We Can](https://www.givingwhatwecan.org/) donation history, in the style of [Jeff Kaufman's donations page](https://www.jefftk.com/donations).
+Every donation in my [Giving What We Can](https://www.givingwhatwecan.org/) donation history, inspired by [Jeff Kaufman's donations page](https://www.jefftk.com/donations).
 
 ## By year
 
