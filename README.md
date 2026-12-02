@@ -1,6 +1,6 @@
 # Donations
 
-Every donation in my [Giving What We Can](https://www.givingwhatwecan.org/) donation history, in the style of [Jeff Kaufman's donations page](https://www.jefftk.com/donations). "Via GWWC" means I donated through Giving What We Can's platform; "reported" means I donated directly and recorded it there.
+Every donation in my [Giving What We Can](https://www.givingwhatwecan.org/) donation history, in the style of [Jeff Kaufman's donations page](https://www.jefftk.com/donations).
 
 ## By year
 
