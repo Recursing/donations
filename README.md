@@ -13,6 +13,7 @@ Every donation in my [Giving What We Can](https://www.givingwhatwecan.org/) dona
 | 2022 | €30,200 |
 | 2021 | €20,935 |
 | 2020 | €2,850 |
+| **Total** | **€88,763.23 + $2,020.16** |
 
 ## By program
 
