@@ -1,6 +1,6 @@
 # Donations
 
-Every donation in my [Giving What We Can](https://www.givingwhatwecan.org/) donation history, inspired by [Jeff Kaufman's donations page](https://www.jefftk.com/donations).
+Every donation in my [Giving What We Can](https://www.givingwhatwecan.org/) donation history, inspired by [Jeff Kaufman's donations page](https://www.jefftk.com/donations). I've [pledged](https://www.givingwhatwecan.org/pledge) to donate 10% of my income, but have been targeting 40%.
 
 ## By year
 
