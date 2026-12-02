@@ -16,50 +16,50 @@ Every donation in my [Giving What We Can](https://www.givingwhatwecan.org/) dona
 
 ## By program
 
-Donations split across several programs are counted under the combination, since the export doesn't give each program's share.
+Donations split across several programs are counted by each program's share.
 
 | Program | Total |
 |---|---:|
-| Charity Entrepreneurship (Incubated Charities Fund) | €23,500 |
+| Charity Entrepreneurship (Incubated Charities Fund) | €24,250 |
 | Happier Lives Institute (Human Wellbeing Research and Advocacy) | €20,300 |
 | Giving What We Can (Donor Lottery) | €10,000 |
-| Family Empowerment Media (Family Planning Campaigns) | €7,100 |
-| Against Malaria Foundation (Bednets To Prevent Malaria) | €6,385 |
+| Family Empowerment Media (Family Planning Campaigns) | €7,860 |
+| Against Malaria Foundation (Bednets To Prevent Malaria) | €6,388.40 |
 | New Incentives (Childhood Immunisation Incentives) | €5,790 |
 | Essere Animali | €3,000 |
-| Charity Entrepreneurship (Incubated Charities Fund) + Suvita (Childhood Immunisation Campaigns) + Family Empowerment Media (Family Planning Campaigns) + Good Food Institute (Advancing Alternative Proteins) | €2,500 |
 | Medecins Sans Frontières (Doctors Without Borders) | €1,550 |
-| GiveWell (All Grants Fund) + StrongMinds (Mental Health Programs) + Social Change Lab (Social Movement Research) + The Humane League (Corporate Animal Welfare Campaigns) + Founders Pledge (Climate Change Fund) | €1,500 |
 | GiveDirectly (Direct Cash Transfers) | €1,420 |
 | Animal Charity Evaluators | $1,000 |
 | Faunalytics | $1,000 |
 | Centre for Effective Altruism (EA Forum Donation Election Fund 2023) | €1,000 |
-| Helen Keller Intl (Vitamin A Supplementation) | €900 |
+| Helen Keller Intl (Vitamin A Supplementation) | €913.05 |
 | The END Fund | €855 |
 | Evidence Action (Deworm the World) | €855 |
+| Suvita (Childhood Immunisation Campaigns) | €750 |
 | Unlimit Health (formerly SCI Foundation) | €650 |
+| Founders Pledge (Climate Change Fund) | €480 |
 | Risks and Resilience Fund | €300 |
+| GiveWell (All Grants Fund) | €291.95 |
+| The Humane League (Corporate Animal Welfare Campaigns) | €290 |
 | Sightsavers (deworming only) | €285 |
-| GiveWell (Top Charities Fund) | €230 |
-| EA Funds (Animal Welfare Fund) | €186 + $10.16 |
+| Good Food Institute (Advancing Alternative Proteins) | €268.49 |
+| StrongMinds (Mental Health Programs) | €267.50 |
+| Social Change Lab (Social Movement Research) | €255 |
+| GiveWell (Top Charities Fund) | €232.50 |
+| EA Funds (Animal Welfare Fund) | €206 + $10.16 |
 | Charity Entrepreneurship (Charity Research & Incubation) | €100 |
 | Giving What We Can (Effective Animal Advocacy Fund) | €55 |
-| Animal Advocacy Africa (Animal Advocacy Capacity Building) + Giving What We Can (Effective Giving Research & Advocacy) | €55 |
-| GiveWell (All Grants Fund) + Helen Keller Intl (Vitamin A Supplementation) | €45 |
-| The Humane League (Corporate Animal Welfare Campaigns) | €35 |
-| Malaria Consortium (Seasonal Malaria Chemoprevention) + Good Food Institute (Advancing Alternative Proteins) + 80,000 Hours (High-Impact Careers Support) | €30.88 |
+| Animal Advocacy Africa (Animal Advocacy Capacity Building) | €50 |
 | Giving What We Can (Global Health and Wellbeing Fund) | €30 |
-| EA Funds (Animal Welfare Fund) + Giving What We Can (Effective Giving Research & Advocacy) | €21.35 |
-| Family Empowerment Media (Family Planning Campaigns) + StrongMinds (Mental Health Programs) | €20 |
-| Malaria Consortium (Seasonal Malaria Chemoprevention) | €15 |
+| Malaria Consortium (Seasonal Malaria Chemoprevention) | €25.19 |
+| 80,000 Hours (High-Impact Careers Support) | €10.50 |
 | Giving What We Can (Malaria Fund) | €5 + $5 |
 | Animal Welfare Observatory (Farmed Animal Welfare) | €5 + $5 |
-| Against Malaria Foundation (Bednets To Prevent Malaria) + Good Food Institute (Advancing Alternative Proteins) + New Incentives (Cash Incentives for Childhood Vaccinations) | €10 |
-| Good Food Institute (Advancing Alternative Proteins) + Giving Green (Effective Giving Research & Advocacy) | €10 |
-| GiveWell (All Grants Fund) | €5 |
-| GiveWell (Top Charities Fund) + StrongMinds (Mental Health Programs) | €5 |
+| Giving What We Can (Effective Giving Research & Advocacy) | €6.35 |
 | EA Funds (Transformative AI Fund) | €5 |
 | Aquatic Life Institute (Aquatic Animal Welfare) | €5 |
+| Giving Green (Effective Giving Research & Advocacy) | €5 |
+| New Incentives (Cash Incentives for Childhood Vaccinations) | €3.30 |
 
 ## All donations
 
